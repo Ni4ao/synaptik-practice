@@ -1,0 +1,36 @@
+{
+  "buyers": 19415,
+  "log_distinct_dates": 241,
+  "log_files": 7,
+  "log_first_day": "2026-02-01",
+  "log_last_day": "2026-09-29",
+  "negative_registration_intervals": 4419,
+  "observed_free": {
+    "buyers": 4423,
+    "median_distinct_active_dates": 4,
+    "median_elapsed_hours": 402.14,
+    "over_7_days": 3043,
+    "within_24_hours": 211
+  },
+  "observed_free_by_route": {
+    "no_prior_record": {
+      "buyers": 1771,
+      "median_distinct_active_dates": 4,
+      "median_elapsed_hours": 372.23,
+      "over_7_days": 1125,
+      "within_24_hours": 170
+    },
+    "prior_trial": {
+      "buyers": 2652,
+      "median_distinct_active_dates": 4.0,
+      "median_elapsed_hours": 404.13,
+      "over_7_days": 1918,
+      "within_24_hours": 41
+    }
+  },
+  "purchase_routes": {
+    "no_prior_record": 6983,
+    "prior_trial": 12432
+  },
+  "without_eligible_free_event": 14992
+}
