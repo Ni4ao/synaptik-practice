@@ -1,0 +1,25 @@
+{
+  "after_7d": 5589,
+  "buyers": 19415,
+  "clients_with_orders": 41237,
+  "eligible_first_failures": 12831,
+  "median_hours": 76.95,
+  "negative_intervals": 4419,
+  "order_created_range": [
+    "2025-04-17T12:23:38.983054",
+    "2026-09-29T11:42:30.500979"
+  ],
+  "order_statuses": {
+    "failed": 53929,
+    "paid": 69942,
+    "pending": 12135
+  },
+  "recovered_7d": 3120,
+  "routes": {
+    "no_prior_trial_record": 6983,
+    "prior_trial": 12432
+  },
+  "unmatched_account_ids": 0,
+  "valid_registration_intervals": 14996,
+  "within_24h": 600
+}
