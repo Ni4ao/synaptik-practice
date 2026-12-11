@@ -1,0 +1,17 @@
+{
+  "trial_accounts": 22193,
+  "linked": {
+    "accounts": 2306,
+    "identifiers": 4317,
+    "shared_identifiers": 182,
+    "shared_accounts": 373,
+    "sequential_identifiers": 26
+  },
+  "session_supported": {
+    "accounts": 1471,
+    "identifiers": 1498,
+    "shared_identifiers": 63,
+    "shared_accounts": 157,
+    "sequential_identifiers": 16
+  }
+}
