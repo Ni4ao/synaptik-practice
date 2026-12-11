@@ -1,0 +1,18 @@
+{
+  "observed_account_months": 14,
+  "fully_observed_months": 0,
+  "max_observed_days_per_month": 12,
+  "reports": 926,
+  "report_accounts": 787,
+  "base_counter_days": 387,
+  "retained_days": 59,
+  "retained_accounts": 13,
+  "first_day": "2026-08-05",
+  "last_day": "2026-09-28",
+  "median_mib": 95.15,
+  "p90_mib": 505.18,
+  "p95_mib": 536.3,
+  "zero_days": 15,
+  "at_or_above_500": 6,
+  "at_or_above_750": 0
+}
